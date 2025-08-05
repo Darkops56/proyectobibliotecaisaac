@@ -1,0 +1,58 @@
+{
+  "Version": 1,
+  "Hash": "UvIs+cdxQaMy0KrYWGbHcCAqDLL7MOsCnkkyFSqyNFw=",
+  "Source": "ProyectoBiblioteca",
+  "BasePath": "_content/ProyectoBiblioteca",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "ProyectoBiblioteca/wwwroot",
+      "Source": "ProyectoBiblioteca",
+      "ContentRoot": "/mnt/Datos/Repos/Test/ProyectoBibliotecaIsaac/ProyectoBiblioteca/wwwroot/",
+      "BasePath": "_content/ProyectoBiblioteca",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "/mnt/Datos/Repos/Test/ProyectoBibliotecaIsaac/ProyectoBiblioteca/wwwroot/css/bootstrap.css",
+      "SourceId": "ProyectoBiblioteca",
+      "SourceType": "Discovered",
+      "ContentRoot": "/mnt/Datos/Repos/Test/ProyectoBibliotecaIsaac/ProyectoBiblioteca/wwwroot/",
+      "BasePath": "_content/ProyectoBiblioteca",
+      "RelativePath": "css/bootstrap.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/css/bootstrap.css"
+    },
+    {
+      "Identity": "/mnt/Datos/Repos/Test/ProyectoBibliotecaIsaac/ProyectoBiblioteca/wwwroot/css/main.css",
+      "SourceId": "ProyectoBiblioteca",
+      "SourceType": "Discovered",
+      "ContentRoot": "/mnt/Datos/Repos/Test/ProyectoBibliotecaIsaac/ProyectoBiblioteca/wwwroot/",
+      "BasePath": "_content/ProyectoBiblioteca",
+      "RelativePath": "css/main.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/css/main.css"
+    }
+  ]
+}

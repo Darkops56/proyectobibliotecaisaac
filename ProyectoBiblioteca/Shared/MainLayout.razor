@@ -1,0 +1,22 @@
+@inherits LayoutComponentBase
+@inject LoginState ls
+<div class="layout">
+    <header>
+        @if(ls.UsuarioActual != null)
+        {
+            <NavMenu />
+        }
+        
+    </header>
+
+    <main>
+        
+        @Body
+    </main>
+    <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+    <footer class="mt-auto custom-align">
+        <div class="custom-color-font">
+            <p> <strong> &copy; 2025 - Lukita's and Sebita's app</strong></p>
+        </div>
+    </footer>
+</div>
